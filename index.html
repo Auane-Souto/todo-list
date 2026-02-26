@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div id="divPrincipal">
+   <header>
+    <h1>Olá, <br>veja suas tarefas!</h1>
+    <p id="data"></p>
+
+   </header>
+
+    <div id="addTarefas">
+    <label for="task">Adicione tarefas:</label>
+    <div id="inputDiv">
+    <input type="text" id="task" placeholder="Digite uma nova tarefa">
+    <button onclick="addTask()"><i class="bi bi-plus"></i></button>
+    </div>
+    </div>
+
+    
+
+    <div id="emAndamento">
+
+        <p>Tarefas:</p>
+    <div id="tasksDiv">
+    <ul class="tasksContainer">
+       
+        
+    </ul>
+    </div>
+    </div>
+    </div> <!-- Fechando a div principal -->
+
+    <script src="script.js"></script>
+</body>
+</html>
